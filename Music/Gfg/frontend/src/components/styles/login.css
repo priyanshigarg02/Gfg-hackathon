@@ -1,0 +1,128 @@
+/* ---------- PAGE ---------- */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #e2e8f0, #cbd5f5);
+}
+
+/* ---------- BOX ---------- */
+.login-box {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- LOGO ---------- */
+.logo-box {
+  width: 50px;
+  height: 50px;
+  background: #7F19E6;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 20px;
+}
+
+/* ---------- TEXT ---------- */
+h2 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* ---------- INPUT ---------- */
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 13px;
+  color: #475569;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+
+/* ---------- PASSWORD ROW ---------- */
+.password-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot {
+  font-size: 12px;
+  color: #7F19E6;
+  cursor: pointer;
+}
+
+/* ---------- BUTTONS ---------- */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #7F19E6, #9333ea);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.guest-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #e9d5ff;
+  border: none;
+  border-radius: 8px;
+  color: #7F19E6;
+  cursor: pointer;
+}
+
+/* ---------- DIVIDER ---------- */
+.divider {
+  margin: 15px 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* ---------- FOOT TEXT ---------- */
+.signup-text {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.signup-text span {
+  color: #7F19E6;
+  cursor: pointer;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 500px) {
+  .login-box {
+    margin: 10px;
+    padding: 20px;
+  }
+}

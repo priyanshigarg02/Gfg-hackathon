@@ -1,0 +1,157 @@
+/* ---------- PAGE ---------- */
+.dashboard {
+  min-height: 100vh;
+  padding: 40px 60px;
+  background: linear-gradient(135deg, #f5f3ff, #e0e7ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------- TITLE ---------- */
+.dash-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+
+  background: linear-gradient(90deg, #7F19E6, #EC4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- INPUT ---------- */
+.input-section {
+  margin-top: 30px;
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+}
+
+.input-section button {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #7F19E6, #9333ea);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ---------- CHART ---------- */
+.chart-container {
+  width: 100%;
+  max-width: 1000px;
+  margin-top: 40px;
+
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+  overflow-x: auto;
+}
+
+/* SVG responsive fix */
+.chart-container svg {
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- TEXT ---------- */
+.chart-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.chart-insight {
+  font-size: 16px;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 10px;
+  padding: 0 10px;
+}
+
+/* ---------- LOADER ---------- */
+.loader {
+  margin-top: 40px;
+  width: 40px;
+  height: 40px;
+  border: 5px solid #e5e7eb;
+  border-top: 5px solid #7F19E6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* ---------- TABLET ---------- */
+@media (max-width: 1024px) {
+  .dashboard {
+    padding: 30px 30px;
+  }
+
+  .dash-title {
+    font-size: 30px;
+  }
+
+  .chart-container {
+    padding: 15px;
+  }
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 20px;
+  }
+
+  .input-section {
+    flex-direction: column;
+  }
+
+  .input-section button {
+    width: 100%;
+  }
+
+  .dash-title {
+    font-size: 26px;
+  }
+
+  .chart-title {
+    font-size: 18px;
+  }
+
+  .chart-insight {
+    font-size: 14px;
+  }
+
+  .chart-container {
+    padding: 15px;
+  }
+}
+
+/* ---------- SMALL MOBILE ---------- */
+@media (max-width: 480px) {
+  .dash-title {
+    font-size: 22px;
+  }
+
+  .input-section input {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .chart-container {
+    padding: 10px;
+  }
+}
